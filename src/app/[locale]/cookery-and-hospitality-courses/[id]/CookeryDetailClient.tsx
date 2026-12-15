@@ -61,6 +61,7 @@ const menuItems = {
   'advanced-diploma-of-hospitality-management': [
     'Course Information',
     'Course Detail',
+    'Units',
   ],
 };
 

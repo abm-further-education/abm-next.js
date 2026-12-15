@@ -1105,6 +1105,7 @@ export async function deleteCourse(courseId: string): Promise<void> {
 
 import {
   ADVANCED_BUSINESS_UNITS,
+  AHM_UNITS,
   ADVANCED_HR_UNITS,
   ADVANCED_PROJECT_UNITS,
   CERTIII_FITNESS_UNITS,
@@ -1137,6 +1138,9 @@ const staticCourseUnitsMap: {
   'sit50422-diploma-of-hospitality-management': [
     { groupTitle: '', groupIndex: 0, units: HM_UNITS_1 as CourseUnitItem[] },
     { groupTitle: '', groupIndex: 1, units: HM_UNITS_2 as CourseUnitItem[] },
+  ],
+  'advanced-diploma-of-hospitality-management': [
+    { groupTitle: '', groupIndex: 0, units: AHM_UNITS as CourseUnitItem[] },
   ],
   'sis40221-certificate-iv-in-fitness': [
     { groupTitle: '', groupIndex: 0, units: CERTIV_FITNESS_UNITS as CourseUnitItem[] },
