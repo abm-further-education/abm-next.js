@@ -1121,7 +1121,6 @@ import {
   // GRADUATE_MANAGEMENT_UNITS,
   HEALTH_SERVICES_ASSISTANCE_UNITS,
   HM_UNITS_1,
-  HM_UNITS_2,
   KM_UNITS,
   PATISSERIE_UNITS,
 } from '@/lib/units';
@@ -1137,7 +1136,6 @@ const staticCourseUnitsMap: {
   ],
   'sit50422-diploma-of-hospitality-management': [
     { groupTitle: '', groupIndex: 0, units: HM_UNITS_1 as CourseUnitItem[] },
-    { groupTitle: '', groupIndex: 1, units: HM_UNITS_2 as CourseUnitItem[] },
   ],
   'advanced-diploma-of-hospitality-management': [
     { groupTitle: '', groupIndex: 0, units: AHM_UNITS as CourseUnitItem[] },
