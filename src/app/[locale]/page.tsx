@@ -73,7 +73,7 @@ export default async function Home({
         <Banner
           slides={[
             {
-              imgPath: '/courses/cookery/patisserie_banner_main.png',
+              imgPath: '/courses/patisserie_banner_2.png',
               title: t('HomePage.banners.patisserie.title'),
               content: t('HomePage.banners.patisserie.content'),
               linkButton: {
